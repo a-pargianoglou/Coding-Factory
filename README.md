@@ -6,8 +6,6 @@ The projects are organized into folders by chapter, covering the topics and conc
 
 ## Contents
 
-## Contents
-
 Chapter 1. **Introduction to Java**
 Chapter 2. **Integer Data Types (int)**
 Chapter 3. **Boolean Data Type, While Loops & If Statements**
