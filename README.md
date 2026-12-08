@@ -6,15 +6,15 @@ The projects are organized into folders by chapter, covering the topics and conc
 
 ## Contents
 
-Chapter 1. **Introduction to Java**
-Chapter 2. **Integer Data Types (int)**
-Chapter 3. **Boolean Data Type, While Loops & If Statements**
-Chapter 4. **Character Data Type, For Loops & Switch Statements**
-Chapter 5. **Floating-Point Numbers (Float/Double) & Structured Programming**
-Chapter 6. **Complex Data Types – Arrays**
-Chapter 7. **String Data Type**
-Chapter 8. **Exception Handling**
-Chapter 9. **File Input/Output (I/O)**
+- Chapter 1. **Introduction to Java**
+- Chapter 2. **Integer Data Types (int)**
+- Chapter 3. **Boolean Data Type, While Loops & If Statements**
+- Chapter 4. **Character Data Type, For Loops & Switch Statements**
+- Chapter 5. **Floating-Point Numbers (Float/Double) & Structured Programming**
+- Chapter 6. **Complex Data Types – Arrays**
+- Chapter 7. **String Data Type**
+- Chapter 8. **Exception Handling**
+- Chapter 9. **File Input/Output (I/O)**
 
 
 ## Tools
